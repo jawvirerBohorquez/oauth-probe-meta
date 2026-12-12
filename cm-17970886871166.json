@@ -1,0 +1,18 @@
+{
+ "client_name": "estia-assess-probe",
+ "redirect_uris": [
+  "https://estia.commonprefix.com/"
+ ],
+ "grant_types": [
+  "client_credentials",
+  "authorization_code",
+  "refresh_token"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "client_secret_post",
+ "client_secret": "probe-secret-9f3a2c",
+ "scope": "openid profile email offline_access",
+ "client_id": "https://cdn.jsdelivr.net/gh/jawvirerBohorquez/oauth-probe-meta@main/cm-17970886871166.json"
+}
